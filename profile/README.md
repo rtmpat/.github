@@ -2,10 +2,12 @@
 
 Tools at the intersection of intellectual-property practice and AI.
 
-I'm **Ryan McCleary**, a registered patent attorney. This organization
-collects the software I build to make patent prosecution and IP work faster
-and more rigorous — mostly [Claude](https://claude.com/claude-code) skills and
-developer tools.
+I'm **Ryan T. McCleary**, a registered patent attorney and shareholder at
+[Young Basile Hanlon & MacFarlane P.C.](https://youngbasile.com/attorney/ryan-t-mccleary/),
+where I work on patent portfolio development, IP litigation, and transactions.
+This organization collects the software I build to make patent
+prosecution and IP work faster and more rigorous — mostly
+[Claude](https://claude.com) skills and developer tools.
 
 ## Projects
 
@@ -15,6 +17,8 @@ developer tools.
 
 ## Get in touch
 
-- **Email:** ryan@rmccleary.com
+- **Email:** gh@rtmcc.com
+- **LinkedIn:** https://www.linkedin.com/in/rmccleary/
+- **Firm profile:** https://youngbasile.com/attorney/ryan-t-mccleary/
 
 <sub>These are personal projects provided as-is. Nothing here is legal advice.</sub>

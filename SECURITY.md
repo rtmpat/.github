@@ -5,7 +5,7 @@
 If you discover a security vulnerability in any repository in this
 organization, please report it privately rather than opening a public issue.
 
-- **Email:** ryan@rmccleary.com
+- **Email:** security@rtmcc.com
 
 Please include:
 
